@@ -1,0 +1,100 @@
+footer {
+  padding: 48px 24px 24px;
+  background: #214b36;
+  color: #fff9ef;
+  scroll-margin-top: 100px;
+}
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+}
+
+.brand {
+  color: inherit;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 26px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.description {
+  max-width: 320px;
+  margin-top: 16px;
+  color: #dce5d9;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.heading {
+  margin-bottom: 16px;
+  color: #edcda1;
+  font-size: 16px;
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-style: normal;
+}
+
+.contact a {
+  color: #fff9ef;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.hours {
+  color: #dce5d9;
+  line-height: 1.8;
+}
+
+.bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #ffffff33;
+  color: #dce5d9;
+  font-size: 14px;
+}
+
+.bottom a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.contact a:hover,
+.bottom a:hover {
+  text-decoration: underline;
+}
+
+.footer a:focus-visible {
+  outline: 3px solid #edcda1;
+  outline-offset: 4px;
+}
+
+@media (max-width: 760px) {
+  .footer {
+    padding: 36px 16px 24px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
