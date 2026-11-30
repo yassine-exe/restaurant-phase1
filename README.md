@@ -40,16 +40,6 @@ git clone https://github.com/yassine-exe/restaurant-phase1.git
 cd restaurant-phase1/web
 npm.cmd ci
 ```
-
-In the current `web` folder, create a file named `.env.local` with the development keys for the team's authentication application:
-
-```env
-NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=YOUR_PUBLISHABLE_KEY
-CLERK_SECRET_KEY=YOUR_SECRET_KEY
-```
-
-Replace the placeholders locally. Keep `.env.local` private; it is ignored by Git. Obtain the development configuration from Atef through a private channel.
-
 Start the application from the `web` folder:
 
 ```powershell
