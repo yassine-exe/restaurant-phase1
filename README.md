@@ -6,7 +6,7 @@ CSCI313 Software Engineering: a working restaurant menu and authenticated accoun
 
 ## Project management
 
-- [Project board](https://github.com/users/atefclouds/projects/3/views/2) (team access required)
+- [Project board](https://github.com/users/atefclouds/projects/3/views/2) 
 - [Task schedule, priorities, and estimates](https://github.com/users/atefclouds/projects/3/views/1)
 - [Phase 1 milestone](https://github.com/yassine-exe/restaurant-phase1/milestone/1)
 - [Requirements](docs/requirements.md)
